@@ -1,0 +1,6 @@
+{
+  "name": "PRANUSRI STORE",
+  "description": "A elegant and modern e-commerce product showcase for PRANUSRI STORE, linking customers directly to Meesho products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
